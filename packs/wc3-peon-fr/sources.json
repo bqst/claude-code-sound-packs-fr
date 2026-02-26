@@ -1,0 +1,19 @@
+{
+  "pack": "wc3-peon-fr",
+  "game": "Warcraft III: Reign of Chaos / The Frozen Throne",
+  "unit": "Peon (Péon orc)",
+  "language": "fr",
+  "wiki": "https://wowwiki.fandom.com/fr/wiki/Répliques_de_Warcraft_III/Orc#Péon",
+  "note": "Sons extraits depuis le wiki WoWWiki FR. Propriété de Blizzard Entertainment.",
+  "convert_command": "ffmpeg -i input.ogg -acodec pcm_s16le -ac 1 -ar 22050 output.wav",
+  "files": {
+    "session-start.wav":      { "source": "Warcraft3ClassicOrcPéonPrêt1.ogg",      "quote": "Travail, travail." },
+    "user-prompt-submit.wav": { "source": "Warcraft3ClassicOrcPéonQuoi1.ogg",       "quote": "Oui ?" },
+    "notification.wav":       { "source": "Warcraft3ClassicOrcPéonQuoi4.ogg",       "quote": "Me voilà !" },
+    "stop.wav":               { "source": "Warcraft3ClassicOrcPéonOui2.ogg",        "quote": "Bien sûr." },
+    "subagent-start.wav":     { "source": "Warcraft3ClassicOrcPéonOui1.ogg",        "quote": "D'accord." },
+    "subagent-stop.wav":      { "source": "Warcraft3ClassicOrcPéonOui3.ogg",        "quote": "Travail, travail." },
+    "task-completed.wav":     { "source": "Warcraft3ClassicOrcPéonOui4.ogg",        "quote": "Quelque chose besoin de moi ?" },
+    "session-end.wav":        { "source": "Warcraft3ClassicOrcPéonÉnervé1.ogg",    "quote": "Arrête de m'embêter." }
+  }
+}

@@ -1,0 +1,5 @@
+packs/*/raw/
+.DS_Store
+*.swp
+*.swo
+*~

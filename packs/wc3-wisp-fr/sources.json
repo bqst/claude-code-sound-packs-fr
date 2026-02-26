@@ -1,0 +1,19 @@
+{
+  "pack": "wc3-wisp-fr",
+  "game": "Warcraft III: Reign of Chaos / The Frozen Throne",
+  "unit": "Wisp (Feu follet elfe de la nuit)",
+  "language": "fr",
+  "wiki": "https://wowwiki.fandom.com/fr/wiki/Répliques_de_Warcraft_III/Elfe_de_la_nuit#Feu_follet",
+  "note": "Sons extraits depuis le wiki WoWWiki FR. Propriété de Blizzard Entertainment. Le Feu follet ne parle pas — ce sont des effets sonores (SFX).",
+  "convert_command": "ffmpeg -i input.ogg -acodec pcm_s16le -ac 1 -ar 22050 output.wav",
+  "files": {
+    "session-start.wav":      { "source": "Warcraft3ClassicElfeDeLaNuitFeuFolletPrêt1.ogg",    "label": "Apparition éthérée" },
+    "user-prompt-submit.wav": { "source": "Warcraft3ClassicElfeDeLaNuitFeuFolletQuoi1.ogg",     "label": "Tintement magique 1" },
+    "notification.wav":       { "source": "Warcraft3ClassicElfeDeLaNuitFeuFolletQuoi2.ogg",     "label": "Tintement magique 2" },
+    "stop.wav":               { "source": "Warcraft3ClassicElfeDeLaNuitFeuFolletOui1.ogg",      "label": "Résonance 1" },
+    "subagent-start.wav":     { "source": "Warcraft3ClassicElfeDeLaNuitFeuFolletOui2.ogg",      "label": "Résonance 2" },
+    "subagent-stop.wav":      { "source": "Warcraft3ClassicElfeDeLaNuitFeuFolletOui3.ogg",      "label": "Résonance 3" },
+    "task-completed.wav":     { "source": "Warcraft3ClassicElfeDeLaNuitFeuFolletQuoi3.ogg",     "label": "Tintement magique 3" },
+    "session-end.wav":        { "source": "Warcraft3ClassicElfeDeLaNuitFeuFolletMort1.ogg",     "label": "Dissipation" }
+  }
+}

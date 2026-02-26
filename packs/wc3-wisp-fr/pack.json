@@ -1,0 +1,18 @@
+{
+  "name": "wc3-wisp-fr",
+  "displayName": "Warcraft III — Feu follet Elfe de la nuit (FR)",
+  "description": "Effets sonores du Feu follet elfe de la nuit (pas de paroles)",
+  "game": "Warcraft III",
+  "faction": "Sentinelles",
+  "language": "fr",
+  "sounds": {
+    "SessionStart":     { "file": "sounds/session-start.wav",      "label": "[apparition éthérée]" },
+    "UserPromptSubmit": { "file": "sounds/user-prompt-submit.wav", "label": "[tintement magique 1]" },
+    "Notification":     { "file": "sounds/notification.wav",       "label": "[tintement magique 2]" },
+    "Stop":             { "file": "sounds/stop.wav",               "label": "[résonance 1]" },
+    "SubagentStart":    { "file": "sounds/subagent-start.wav",     "label": "[résonance 2]" },
+    "SubagentStop":     { "file": "sounds/subagent-stop.wav",      "label": "[résonance 3]" },
+    "TaskCompleted":    { "file": "sounds/task-completed.wav",     "label": "[tintement magique 3]" },
+    "SessionEnd":       { "file": "sounds/session-end.wav",        "label": "[dissipation]" }
+  }
+}

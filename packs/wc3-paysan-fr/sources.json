@@ -1,0 +1,19 @@
+{
+  "pack": "wc3-paysan-fr",
+  "game": "Warcraft III: Reign of Chaos / The Frozen Throne",
+  "unit": "Peasant (Paysan humain)",
+  "language": "fr",
+  "wiki": "https://wowwiki.fandom.com/fr/wiki/Répliques_de_Warcraft_III/Humain#Paysan",
+  "note": "Sons extraits depuis le wiki WoWWiki FR. Propriété de Blizzard Entertainment.",
+  "convert_command": "ffmpeg -i input.ogg -acodec pcm_s16le -ac 1 -ar 22050 output.wav",
+  "files": {
+    "session-start.wav":      { "source": "Warcraft3ClassicHumainPaysanPrêt1.ogg",         "quote": "Prêt à travailler !" },
+    "user-prompt-submit.wav": { "source": "Warcraft3ClassicHumainPaysanQuoi1.ogg",          "quote": "Oui messire ?" },
+    "notification.wav":       { "source": "Warcraft3ClassicHumainPaysanQuoi4.ogg",          "quote": "Pardon ?" },
+    "stop.wav":               { "source": "Warcraft3ClassicHumainPaysanOui3.ogg",           "quote": "Très bien !" },
+    "subagent-start.wav":     { "source": "Warcraft3ClassicHumainPaysanOui1.ogg",           "quote": "Bien !" },
+    "subagent-stop.wav":      { "source": "Warcraft3ClassicHumainPaysanOui2.ogg",           "quote": "Oui monseigneur !" },
+    "task-completed.wav":     { "source": "Warcraft3ClassicHumainPaysanOui4.ogg",           "quote": "Je m'en charge !" },
+    "session-end.wav":        { "source": "Warcraft3ClassicHumainPaysanCriDeGuerre1.ogg",   "quote": "Aaaah !" }
+  }
+}

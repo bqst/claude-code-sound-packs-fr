@@ -1,0 +1,18 @@
+{
+  "name": "wc3-paysan-fr",
+  "displayName": "Warcraft III — Paysan Humain (FR)",
+  "description": "Répliques du Paysan humain en français",
+  "game": "Warcraft III",
+  "faction": "Alliance",
+  "language": "fr",
+  "sounds": {
+    "SessionStart":     { "file": "sounds/session-start.wav",      "label": "Prêt à travailler !" },
+    "UserPromptSubmit": { "file": "sounds/user-prompt-submit.wav", "label": "Oui messire ?" },
+    "Notification":     { "file": "sounds/notification.wav",       "label": "Pardon ?" },
+    "Stop":             { "file": "sounds/stop.wav",               "label": "Très bien !" },
+    "SubagentStart":    { "file": "sounds/subagent-start.wav",     "label": "Bien !" },
+    "SubagentStop":     { "file": "sounds/subagent-stop.wav",      "label": "Oui monseigneur !" },
+    "TaskCompleted":    { "file": "sounds/task-completed.wav",     "label": "Je m'en charge !" },
+    "SessionEnd":       { "file": "sounds/session-end.wav",        "label": "Aaaah !" }
+  }
+}

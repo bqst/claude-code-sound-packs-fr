@@ -1,0 +1,18 @@
+{
+  "name": "wc3-acolyte-fr",
+  "displayName": "Warcraft III — Acolyte Mort-vivant (FR)",
+  "description": "Répliques de l'Acolyte mort-vivant en français",
+  "game": "Warcraft III",
+  "faction": "Fléau",
+  "language": "fr",
+  "sounds": {
+    "SessionStart":     { "file": "sounds/session-start.wav",      "label": "Les Damnés sont à vos ordres." },
+    "UserPromptSubmit": { "file": "sounds/user-prompt-submit.wav", "label": "Vos ordres, maître ?" },
+    "Notification":     { "file": "sounds/notification.wav",       "label": "Où doit couler mon sang ?" },
+    "Stop":             { "file": "sounds/stop.wav",               "label": "Votre volonté sera faite." },
+    "SubagentStart":    { "file": "sounds/subagent-start.wav",     "label": "Avec plaisir." },
+    "SubagentStop":     { "file": "sounds/subagent-stop.wav",      "label": "Oui maître." },
+    "TaskCompleted":    { "file": "sounds/task-completed.wav",     "label": "Je ferai selon vos ordres." },
+    "SessionEnd":       { "file": "sounds/session-end.wav",        "label": "Ma vie pour Ner'zhul." }
+  }
+}

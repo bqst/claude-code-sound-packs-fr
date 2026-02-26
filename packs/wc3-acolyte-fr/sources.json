@@ -1,0 +1,19 @@
+{
+  "pack": "wc3-acolyte-fr",
+  "game": "Warcraft III: Reign of Chaos / The Frozen Throne",
+  "unit": "Acolyte (Acolyte mort-vivant)",
+  "language": "fr",
+  "wiki": "https://wowwiki.fandom.com/fr/wiki/Répliques_de_Warcraft_III/Mort-vivant#Acolyte",
+  "note": "Sons extraits depuis le wiki WoWWiki FR. Propriété de Blizzard Entertainment.",
+  "convert_command": "ffmpeg -i input.ogg -acodec pcm_s16le -ac 1 -ar 22050 output.wav",
+  "files": {
+    "session-start.wav":      { "source": "Warcraft3ClassicMortVivantAcolytePrêt1.ogg",  "quote": "Les Damnés sont à vos ordres." },
+    "user-prompt-submit.wav": { "source": "Warcraft3ClassicMortVivantAcolyteQuoi3.ogg",   "quote": "Vos ordres, maître ?" },
+    "notification.wav":       { "source": "Warcraft3ClassicMortVivantAcolyteQuoi4.ogg",   "quote": "Où doit couler mon sang ?" },
+    "stop.wav":               { "source": "Warcraft3ClassicMortVivantAcolyteOui4.ogg",    "quote": "Votre volonté sera faite." },
+    "subagent-start.wav":     { "source": "Warcraft3ClassicMortVivantAcolyteOui1.ogg",    "quote": "Avec plaisir." },
+    "subagent-stop.wav":      { "source": "Warcraft3ClassicMortVivantAcolyteOui2.ogg",    "quote": "Oui maître." },
+    "task-completed.wav":     { "source": "Warcraft3ClassicMortVivantAcolyteQuoi5.ogg",   "quote": "Je ferai selon vos ordres." },
+    "session-end.wav":        { "source": "Warcraft3ClassicMortVivantAcolyteQuoi1.ogg",   "quote": "Ma vie pour Ner'zhul." }
+  }
+}
